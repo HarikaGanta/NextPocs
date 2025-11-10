@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BookingSystem.API",
+    "\\BookingSystem.API\\Controllers",
+    "\\BookingSystem.BLL",
+    "\\BookingSystem.BLL\\Interfaces",
+    "\\BookingSystem.BLL\\Services",
+    "\\BookingSystem.DAL",
+    "\\BookingSystem.DAL\\Dto",
+    "\\BookingSystem.DAL\\Interfaces",
+    "\\BookingSystem.DAL\\Repository"
+  ],
+  "SelectedNode": "\\BookingSystem.DAL\\Repository\\SeatAvailabilityRepository.cs",
+  "PreviewInSolutionExplorer": false
+}

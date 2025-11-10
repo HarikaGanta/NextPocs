@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Poc-1", "Poc-1", "{751A4813-0F8C-DADC-40F7-080C39714CE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "poc-1-backend", "Poc-1\poc-1-backend\poc-1-backend.csproj", "{E3821978-F9B8-9BA5-C5BE-84240F8978EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3821978-F9B8-9BA5-C5BE-84240F8978EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3821978-F9B8-9BA5-C5BE-84240F8978EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3821978-F9B8-9BA5-C5BE-84240F8978EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3821978-F9B8-9BA5-C5BE-84240F8978EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E3821978-F9B8-9BA5-C5BE-84240F8978EF} = {751A4813-0F8C-DADC-40F7-080C39714CE1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {097EEBF1-7A4C-429F-9329-BF65BB58A4E1}
+	EndGlobalSection
+EndGlobal

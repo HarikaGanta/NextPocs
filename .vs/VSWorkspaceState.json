@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\first-app",
+    "\\first-app\\src",
+    "\\first-app\\src\\app",
+    "\\first-app\\src\\app\\components",
+    "\\first-app\\src\\app\\login"
+  ],
+  "SelectedNode": "\\first-app\\src\\app\\layout.tsx",
+  "PreviewInSolutionExplorer": false
+}

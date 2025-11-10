@@ -1,0 +1,12 @@
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.AssemblyInfo.cs
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\bin\Debug\net9.0\BookingSystem.DAL.deps.json
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\bin\Debug\net9.0\BookingSystem.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\bin\Debug\net9.0\BookingSystem.DAL.pdb
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\refint\BookingSystem.DAL.dll
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\BookingSystem.DAL.pdb
+C:\Users\harika.ganta\OneDrive - Paltech Consulting Private Limited\Desktop\Training Practise\Next.js\Assignment-3\BookingSystem.DAL\obj\Debug\net9.0\ref\BookingSystem.DAL.dll

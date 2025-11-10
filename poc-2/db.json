@@ -1,0 +1,484 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Product 1",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 496,
+      "status": "Inactive"
+    },
+    {
+      "id": 2,
+      "name": "Product 2",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 201,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Product 3",
+      "type": "Food",
+      "category": "E",
+      "qty_in_stock": 339,
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Product 4",
+      "type": "Clothing",
+      "category": "A",
+      "qty_in_stock": 310,
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Product 5",
+      "type": "Toys",
+      "category": "B",
+      "qty_in_stock": 317,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Product 6",
+      "type": "Toys",
+      "category": "B",
+      "qty_in_stock": 207,
+      "status": "Active"
+    },
+    {
+      "id": 7,
+      "name": "Product 7",
+      "type": "Furniture",
+      "category": "E",
+      "qty_in_stock": 210,
+      "status": "Inactive"
+    },
+    {
+      "id": 8,
+      "name": "Product 8",
+      "type": "Books",
+      "category": "C",
+      "qty_in_stock": 313,
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "name": "Product 9",
+      "type": "Books",
+      "category": "C",
+      "qty_in_stock": 390,
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Product 10",
+      "type": "Toys",
+      "category": "B",
+      "qty_in_stock": 453,
+      "status": "Inactive"
+    },
+    {
+      "id": 11,
+      "name": "Product 11",
+      "type": "Food",
+      "category": "E",
+      "qty_in_stock": 406,
+      "status": "Inactive"
+    },
+    {
+      "id": 12,
+      "name": "Product 12",
+      "type": "Toys",
+      "category": "A",
+      "qty_in_stock": 314,
+      "status": "Active"
+    },
+    {
+      "id": 13,
+      "name": "Product 13",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 368,
+      "status": "Inactive"
+    },
+    {
+      "id": 14,
+      "name": "Product 14",
+      "type": "Toys",
+      "category": "A",
+      "qty_in_stock": 431,
+      "status": "Active"
+    },
+    {
+      "id": 15,
+      "name": "Product 15",
+      "type": "Food",
+      "category": "E",
+      "qty_in_stock": 432,
+      "status": "Inactive"
+    },
+    {
+      "id": 16,
+      "name": "Product 16",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 238,
+      "status": "Active"
+    },
+    {
+      "id": 17,
+      "name": "Product 17",
+      "type": "Clothing",
+      "category": "D",
+      "qty_in_stock": 410,
+      "status": "Inactive"
+    },
+    {
+      "id": 18,
+      "name": "Product 18",
+      "type": "Electronics",
+      "category": "C",
+      "qty_in_stock": 264,
+      "status": "Active"
+    },
+    {
+      "id": 19,
+      "name": "Product 19",
+      "type": "Electronics",
+      "category": "A",
+      "qty_in_stock": 11,
+      "status": "Inactive"
+    },
+    {
+      "id": 20,
+      "name": "Product 20",
+      "type": "Toys",
+      "category": "A",
+      "qty_in_stock": 449,
+      "status": "Active"
+    },
+    {
+      "id": 21,
+      "name": "Product 21",
+      "type": "Books",
+      "category": "D",
+      "qty_in_stock": 224,
+      "status": "Inactive"
+    },
+    {
+      "id": 22,
+      "name": "Product 22",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 20,
+      "status": "Inactive"
+    },
+    {
+      "id": 23,
+      "name": "Product 23",
+      "type": "Electronics",
+      "category": "E",
+      "qty_in_stock": 32,
+      "status": "Inactive"
+    },
+    {
+      "id": 24,
+      "name": "Product 24",
+      "type": "Furniture",
+      "category": "B",
+      "qty_in_stock": 355,
+      "status": "Active"
+    },
+    {
+      "id": 25,
+      "name": "Product 25",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 6,
+      "status": "Inactive"
+    },
+    {
+      "id": 26,
+      "name": "Product 26",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 2,
+      "status": "Active"
+    },
+    {
+      "id": 27,
+      "name": "Product 27",
+      "type": "Electronics",
+      "category": "E",
+      "qty_in_stock": 449,
+      "status": "Inactive"
+    },
+    {
+      "id": 28,
+      "name": "Product 28",
+      "type": "Food",
+      "category": "A",
+      "qty_in_stock": 251,
+      "status": "Inactive"
+    },
+    {
+      "id": 29,
+      "name": "Product 29",
+      "type": "Furniture",
+      "category": "A",
+      "qty_in_stock": 108,
+      "status": "Active"
+    },
+    {
+      "id": 30,
+      "name": "Product 30",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 27,
+      "status": "Active"
+    },
+    {
+      "id": 31,
+      "name": "Product 31",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 70,
+      "status": "Inactive"
+    },
+    {
+      "id": 32,
+      "name": "Product 32",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 178,
+      "status": "Inactive"
+    },
+    {
+      "id": 33,
+      "name": "Product 33",
+      "type": "Furniture",
+      "category": "B",
+      "qty_in_stock": 355,
+      "status": "Inactive"
+    },
+    {
+      "id": 34,
+      "name": "Product 34",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 270,
+      "status": "Active"
+    },
+    {
+      "id": 35,
+      "name": "Product 35",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 277,
+      "status": "Inactive"
+    },
+    {
+      "id": 36,
+      "name": "Product 36",
+      "type": "Toys",
+      "category": "E",
+      "qty_in_stock": 148,
+      "status": "Active"
+    },
+    {
+      "id": 37,
+      "name": "Product 37",
+      "type": "Clothing",
+      "category": "C",
+      "qty_in_stock": 125,
+      "status": "Inactive"
+    },
+    {
+      "id": 38,
+      "name": "Product 38",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 61,
+      "status": "Active"
+    },
+    {
+      "id": 39,
+      "name": "Product 39",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 369,
+      "status": "Inactive"
+    },
+    {
+      "id": 40,
+      "name": "Product 40",
+      "type": "Electronics",
+      "category": "D",
+      "qty_in_stock": 12,
+      "status": "Active"
+    },
+    {
+      "id": 41,
+      "name": "Product 41",
+      "type": "Books",
+      "category": "D",
+      "qty_in_stock": 187,
+      "status": "Active"
+    },
+    {
+      "id": 42,
+      "name": "Product 42",
+      "type": "Electronics",
+      "category": "E",
+      "qty_in_stock": 216,
+      "status": "Inactive"
+    },
+    {
+      "id": 43,
+      "name": "Product 43",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 305,
+      "status": "Active"
+    },
+    {
+      "id": 44,
+      "name": "Product 44",
+      "type": "Electronics",
+      "category": "D",
+      "qty_in_stock": 147,
+      "status": "Active"
+    },
+    {
+      "id": 45,
+      "name": "Product 45",
+      "type": "Toys",
+      "category": "E",
+      "qty_in_stock": 57,
+      "status": "Active"
+    },
+    {
+      "id": 46,
+      "name": "Product 46",
+      "type": "Electronics",
+      "category": "C",
+      "qty_in_stock": 187,
+      "status": "Inactive"
+    },
+    {
+      "id": 47,
+      "name": "Product 47",
+      "type": "Books",
+      "category": "B",
+      "qty_in_stock": 303,
+      "status": "Active"
+    },
+    {
+      "id": 48,
+      "name": "Product 48",
+      "type": "Toys",
+      "category": "B",
+      "qty_in_stock": 337,
+      "status": "Inactive"
+    },
+    {
+      "id": 49,
+      "name": "Product 49",
+      "type": "Clothing",
+      "category": "C",
+      "qty_in_stock": 353,
+      "status": "Active"
+    },
+    {
+      "id": 50,
+      "name": "Product 50",
+      "type": "Electronics",
+      "category": "E",
+      "qty_in_stock": 370,
+      "status": "Inactive"
+    },
+    {
+      "id": 51,
+      "name": "Product 51",
+      "type": "Electronics",
+      "category": "D",
+      "qty_in_stock": 46,
+      "status": "Inactive"
+    },
+    {
+      "id": 52,
+      "name": "Product 52",
+      "type": "Books",
+      "category": "D",
+      "qty_in_stock": 72,
+      "status": "Inactive"
+    },
+    {
+      "id": 53,
+      "name": "Product 53",
+      "type": "Toys",
+      "category": "B",
+      "qty_in_stock": 475,
+      "status": "Inactive"
+    },
+    {
+      "id": 54,
+      "name": "Product 54",
+      "type": "Books",
+      "category": "E",
+      "qty_in_stock": 101,
+      "status": "Inactive"
+    },
+    {
+      "id": 55,
+      "name": "Product 55",
+      "type": "Electronics",
+      "category": "D",
+      "qty_in_stock": 473,
+      "status": "Active"
+    },
+    {
+      "id": 56,
+      "name": "Product 56",
+      "type": "Food",
+      "category": "C",
+      "qty_in_stock": 398,
+      "status": "Inactive"
+    },
+    {
+      "id": 57,
+      "name": "Product 57",
+      "type": "Clothing",
+      "category": "E",
+      "qty_in_stock": 417,
+      "status": "Active"
+    },
+    {
+      "id": 58,
+      "name": "Product 58",
+      "type": "Furniture",
+      "category": "C",
+      "qty_in_stock": 95,
+      "status": "Active"
+    },
+    {
+      "id": 59,
+      "name": "Product 59",
+      "type": "Clothing",
+      "category": "B",
+      "qty_in_stock": 332,
+      "status": "Inactive"
+    },
+    {
+      "id": 60,
+      "name": "Product 60",
+      "type": "Electronics",
+      "category": "B",
+      "qty_in_stock": 68,
+      "status": "Active"
+    }
+  ]
+}

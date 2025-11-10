@@ -1,0 +1,6 @@
+@Csv_HostAddress = http://localhost:5233
+
+GET {{Csv_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
